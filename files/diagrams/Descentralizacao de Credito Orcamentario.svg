@@ -1,0 +1,595 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="1230" height="1086px" viewBox="14, 14, 1230, 1086" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xml="http://www.w3.org/XML/1998/namespace" version="1.1">
+  <defs>
+    <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlowea55e1c3-ee6b-480b-8b87-564b3244ea02">
+      <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+    </marker>
+  </defs>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 30, 30)" id="gfx-e13e1b63-ccba-435a-acea-a1494bb7cd2a" display="block" class="djs-element djs-shape" data-element-id="e13e1b63-ccba-435a-acea-a1494bb7cd2a">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="1198" height="924" opacity="0" fill-opacity="0" style="fill:transparent;" />
+          <path d="M1198 0 L0 0 L0 924 L1198 924 z M50 0 L50 924" stroke-width="1px" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+      <svg width="50" height="924" class="djs-svg-text">
+        <text transform="matrix(-1.83697E-16, -1, 1, -1.83697E-16, 0, 924)" font-family="'Segoe UI'" font-size="13.2815px" font-style="normal" font-weight="bold" lineHeight="1.2" textDirection="270" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="330.6073" y="28.75">Descentralização de Crédito Orçamentário</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 80, 30)" id="gfx-cf07ffea-1475-450c-98b1-d914ec43c48f" display="block" class="djs-element djs-shape" data-element-id="cf07ffea-1475-450c-98b1-d914ec43c48f">
+      <g class="djs-visual">
+        <path d="M1148 0 L0 0 L0 133 L1148 133 z" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:#505050;" />
+        <rect x="0" y="0" width="1148" height="133" opacity="0" fill-opacity="0" style="fill:transparent;" />
+      </g>
+      <svg width="30" height="133" class="djs-svg-text">
+        <text transform="matrix(-1.83697E-16, -1, 1, -1.83697E-16, 0, 133)" font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="bold" lineHeight="1.2" textDirection="270" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="52.97352" y="18.25">SEAD</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 80, 163)" id="gfx-fee35c46-9602-451b-b4fc-22d829f3fe08" display="block" class="djs-element djs-shape" data-element-id="fee35c46-9602-451b-b4fc-22d829f3fe08">
+      <g class="djs-visual">
+        <path d="M1148 0 L0 0 L0 130 L1148 130 z" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:#505050;" />
+        <rect x="0" y="0" width="1148" height="130" opacity="0" fill-opacity="0" style="fill:transparent;" />
+      </g>
+      <svg width="30" height="130" class="djs-svg-text">
+        <text transform="matrix(-1.83697E-16, -1, 1, -1.83697E-16, 0, 130)" font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="bold" lineHeight="1.2" textDirection="270" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="28.5275" y="11.75">GABINETE DO </tspan>
+          <tspan x="33.84267" y="24.75">SECRETÁRIO</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 80, 293)" id="gfx-0abcebbc-3678-4b88-88f8-8d114b93f1b1" display="block" class="djs-element djs-shape" data-element-id="0abcebbc-3678-4b88-88f8-8d114b93f1b1">
+      <g class="djs-visual">
+        <path d="M1148 0 L0 0 L0 136 L1148 136 z" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:#505050;" />
+        <rect x="0" y="0" width="1148" height="136" opacity="0" fill-opacity="0" style="fill:transparent;" />
+      </g>
+      <svg width="30" height="136" class="djs-svg-text">
+        <text transform="matrix(-1.83697E-16, -1, 1, -1.83697E-16, 0, 136)" font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="bold" lineHeight="1.2" textDirection="270" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="18.63109" y="9.75">COADI - Orçamento</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 80, 429)" id="gfx-1f0bc619-edd6-476d-bcc8-4db48a237027" display="block" class="djs-element djs-shape" data-element-id="1f0bc619-edd6-476d-bcc8-4db48a237027">
+      <g class="djs-visual">
+        <path d="M1148 0 L0 0 L0 140 L1148 140 z" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:#505050;" />
+        <rect x="0" y="0" width="1148" height="140" opacity="0" fill-opacity="0" style="fill:transparent;" />
+      </g>
+      <svg width="30" height="140" class="djs-svg-text">
+        <text transform="matrix(-1.83697E-16, -1, 1, -1.83697E-16, 0, 140)" font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="bold" lineHeight="1.2" textDirection="270" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="22.82196" y="18.25">ASSEJUR - Jurídico</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 80, 569)" id="gfx-1837fc21-5f88-4bed-9b21-938b5da0ea93" display="block" class="djs-element djs-shape" data-element-id="1837fc21-5f88-4bed-9b21-938b5da0ea93">
+      <g class="djs-visual">
+        <path d="M1148 0 L0 0 L0 122 L1148 122 z" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:#505050;" />
+        <rect x="0" y="0" width="1148" height="122" opacity="0" fill-opacity="0" style="fill:transparent;" />
+      </g>
+      <svg width="30" height="122" class="djs-svg-text">
+        <text transform="matrix(-1.83697E-16, -1, 1, -1.83697E-16, 0, 122)" font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="bold" lineHeight="1.2" textDirection="270" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="26.06504" y="18.25">FES - Finanças</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 80, 691)" id="gfx-854c9806-696f-4f27-a777-fec7c830c0b9" display="block" class="djs-element djs-shape" data-element-id="854c9806-696f-4f27-a777-fec7c830c0b9">
+      <g class="djs-visual">
+        <path d="M1148 0 L0 0 L0 138 L1148 138 z" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:#505050;" />
+        <rect x="0" y="0" width="1148" height="138" opacity="0" fill-opacity="0" style="fill:transparent;" />
+      </g>
+      <svg width="30" height="138" class="djs-svg-text">
+        <text transform="matrix(-1.83697E-16, -1, 1, -1.83697E-16, 0, 138)" font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="bold" lineHeight="1.2" textDirection="270" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="18.40729" y="18.25">UGTSIC - Tecnologia</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 80, 829)" id="gfx-e54fbf3c-5e1b-44aa-8d3e-4acda826c7e1" display="block" class="djs-element djs-shape" data-element-id="e54fbf3c-5e1b-44aa-8d3e-4acda826c7e1">
+      <g class="djs-visual">
+        <path d="M1148 0 L0 0 L0 125 L1148 125 z" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:#505050;" />
+        <rect x="0" y="0" width="1148" height="125" opacity="0" fill-opacity="0" style="fill:transparent;" />
+      </g>
+      <svg width="30" height="125" class="djs-svg-text">
+        <text transform="matrix(-1.83697E-16, -1, 1, -1.83697E-16, 0, 125)" font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="bold" lineHeight="1.2" textDirection="270" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="50.26731" y="18.25">DOE </tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 178, 201)" id="gfx-25fd75a2-024d-4479-a027-683334f6d27d" display="block" class="djs-element djs-shape" data-element-id="25fd75a2-024d-4479-a027-683334f6d27d">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="83" height="60" rx="8" stroke-width="2px" class="" style="fill:#ECEFFF;stroke:#03689A;" />
+          <g />
+        </g>
+      </g>
+      <svg width="83" height="56" class="djs-svg-text">
+        <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="21.54086" y="26.75">Analisar </tspan>
+          <tspan x="17.05797" y="39.75">solicitação</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 478, 338)" id="gfx-6dbf0302-7984-41da-9489-650178ecff0e" display="block" class="djs-element djs-shape" data-element-id="6dbf0302-7984-41da-9489-650178ecff0e">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="90" height="60" rx="8" stroke-width="2px" class="" style="fill:#ECEFFF;stroke:#03689A;" />
+          <g />
+        </g>
+      </g>
+      <svg width="90" height="56" class="djs-svg-text">
+        <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="24.72714" y="20.25">Verificar </tspan>
+          <tspan x="12.39849" y="33.25">Programação </tspan>
+          <tspan x="13.30598" y="46.25">Orçamentária</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 326, 71)" id="gfx-d3373470-59f3-4072-b67d-001b595c9834" display="block" class="djs-element djs-shape" data-element-id="d3373470-59f3-4072-b67d-001b595c9834">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="90" height="60" rx="8" stroke-width="2px" class="" style="fill:#ECEFFF;stroke:#03689A;" />
+          <g />
+        </g>
+      </g>
+      <svg width="90" height="56" class="djs-svg-text">
+        <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="12.0044" y="20.25"> Retorna para </tspan>
+          <tspan x="19.29787" y="33.25">SEAD com </tspan>
+          <tspan x="18.9375" y="46.25">justificativa</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 618, 338)" id="gfx-8919ae27-ffeb-4e2c-b44e-6efe429d0420" display="block" class="djs-element djs-shape" data-element-id="8919ae27-ffeb-4e2c-b44e-6efe429d0420">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="90" height="60" rx="8" stroke-width="2px" class="" style="fill:#ECEFFF;stroke:#03689A;" />
+          <g />
+        </g>
+      </g>
+      <svg width="90" height="56" class="djs-svg-text">
+        <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="7.679665" y="26.75">Elaborar Minuta</tspan>
+          <tspan x="23.65372" y="39.75">do TDCO</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 618, 465)" id="gfx-b32efd6d-3b54-4623-b1d3-5c612dcc80e1" display="block" class="djs-element djs-shape" data-element-id="b32efd6d-3b54-4623-b1d3-5c612dcc80e1">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="90" height="60" rx="8" stroke-width="2px" class="" style="fill:#ECEFFF;stroke:#03689A;" />
+          <g />
+        </g>
+      </g>
+      <svg width="90" height="56" class="djs-svg-text">
+        <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="25.04086" y="20.25">Analisar </tspan>
+          <tspan x="10.76505" y="33.25">conformidade </tspan>
+          <tspan x="33.82257" y="46.25">legal</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 618, 590)" id="gfx-b2310baa-1383-4a21-acd6-4a9218c9d1c4" display="block" class="djs-element djs-shape" data-element-id="b2310baa-1383-4a21-acd6-4a9218c9d1c4">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="90" height="60" rx="8" stroke-width="2px" class="" style="fill:#ECEFFF;stroke:#03689A;" />
+          <g />
+        </g>
+      </g>
+      <svg width="90" height="56" class="djs-svg-text">
+        <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="7.417809" y="26.75">Emitir Notas de </tspan>
+          <tspan x="5.724731" y="39.75">Descentralização</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 796, 191)" id="gfx-1a63c731-5eef-4f77-813b-89fee0071a54" display="block" class="djs-element djs-shape" data-element-id="1a63c731-5eef-4f77-813b-89fee0071a54">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="90" height="60" rx="8" stroke-width="2px" class="" style="fill:#ECEFFF;stroke:#03689A;" />
+          <g />
+        </g>
+      </g>
+      <svg width="90" height="56" class="djs-svg-text">
+        <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="20.7187" y="26.75">Aprovar e </tspan>
+          <tspan x="12.20406" y="39.75">Assinar Termo</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 934, 191)" id="gfx-88427509-c299-470c-8b54-574ed7274486" display="block" class="djs-element djs-shape" data-element-id="88427509-c299-470c-8b54-574ed7274486">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="90" height="60" rx="8" stroke-width="2px" class="" style="fill:#ECEFFF;stroke:#03689A;" />
+          <g />
+        </g>
+      </g>
+      <svg width="90" height="56" class="djs-svg-text">
+        <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="5.911392" y="20.25">Encaminhar para</tspan>
+          <tspan x="10.73395" y="33.25">publicação no </tspan>
+          <tspan x="34.58743" y="46.25">DOE</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 934, 865)" id="gfx-2022ae46-38c1-4ddd-bee9-1f4a4d4918e6" display="block" class="djs-element djs-shape" data-element-id="2022ae46-38c1-4ddd-bee9-1f4a4d4918e6">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="90" height="60" rx="8" stroke-width="2px" class="" style="fill:#ECEFFF;stroke:#03689A;" />
+          <g />
+        </g>
+      </g>
+      <svg width="90" height="56" class="djs-svg-text">
+        <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="17.30144" y="26.75">Publicar no </tspan>
+          <tspan x="14.91351" y="39.75">Diário Oficial</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 205, 85)" id="gfx-bdeb7723-368e-4890-80e1-298b53e3a954" display="block" class="djs-element djs-shape" data-element-id="bdeb7723-368e-4890-80e1-298b53e3a954">
+      <g class="djs-visual">
+        <g>
+          <g transform="translate(-8.90625, -8.90625) scale(1.5)">
+            <path d="M16 25.2 C10.9 25.2 6.8 21.1 6.8 16 C6.8 10.9 10.9 6.8 16 6.8 C21.1 6.8 25.2 10.9 25.2 16 C25.2 21.1 21.1 25.2 16 25.2 L16 25.2 z" style="fill:#E6FF97;" />
+            <path d="M15.9 7 C20.9 7 24.9 11 24.9 16 C24.9 21 20.9 25 15.9 25 C10.9 25 6.9 21 6.9 16 C6.9 11 10.9 7 15.9 7 M15.9 6 C10.4 6 5.9 10.5 5.9 16 C5.9 21.5 10.4 26 15.9 26 C21.4 26 25.9 21.5 25.9 16 C25.9 10.5 21.4 6 15.9 6 z" stroke-width="0.2px" class="" style="fill:#62A716;stroke:#62A716;" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 145, 46)" id="gfx-27bd2441-47da-459a-bf2c-df3a914bedb2" display="block" class="djs-element djs-shape" data-element-id="27bd2441-47da-459a-bf2c-df3a914bedb2">
+      <g class="djs-visual">
+        <rect x="0" y="0" width="151" height="66" fill-opacity="0" stroke-opacity="0" style="fill:#FFFFFF;stroke:transparent;" />
+        <svg width="151" height="61" class="djs-svg-text">
+          <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+            <tspan x="20.3077" y="14.75">Envio da Solicitação de </tspan>
+            <tspan x="36.22473" y="27.75">Descentralização</tspan>
+          </text>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 466, 86)" id="gfx-3d460857-0f10-4c9e-8041-ed37122728fc" display="block" class="djs-element djs-shape" data-element-id="3d460857-0f10-4c9e-8041-ed37122728fc">
+      <g class="djs-visual">
+        <g>
+          <g transform="translate(-8.90625, -8.90625) scale(1.5)">
+            <path d="M16 25.2 A9.2 9.2 0 1 1 25.2 16 A9.2 9.2 0 0 1 16 25.2 z" style="fill:#EEAAAA;" />
+            <path d="M16 7.5 A8.5 8.5 0 1 1 7.5 16 A8.5 8.5 0 0 1 16 7.5 M16 6 A10 10 0 1 0 26 16 A10 10 0 0 0 16 6 z" stroke-width="0.4px" class="" style="fill:#990000;stroke:#990000;" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 436, 124)" id="gfx-e2d5210a-365a-4265-b66d-49528a1a6d47" display="block" class="djs-element djs-shape" data-element-id="e2d5210a-365a-4265-b66d-49528a1a6d47">
+      <g class="djs-visual">
+        <rect x="0" y="0" width="90" height="30" fill-opacity="0" stroke-opacity="0" style="fill:#FFFFFF;stroke:transparent;" />
+        <svg width="90" height="25" class="djs-svg-text">
+          <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+            <tspan x="36.54757" y="14.75">Fim</tspan>
+          </text>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 1095, 880)" id="gfx-bf6c3f1f-a6eb-4573-8602-92e7c3c71357" display="block" class="djs-element djs-shape" data-element-id="bf6c3f1f-a6eb-4573-8602-92e7c3c71357">
+      <g class="djs-visual">
+        <g>
+          <g transform="translate(-8.90625, -8.90625) scale(1.5)">
+            <path d="M16 25.2 A9.2 9.2 0 1 1 25.2 16 A9.2 9.2 0 0 1 16 25.2 z" style="fill:#EEAAAA;" />
+            <path d="M16 7.5 A8.5 8.5 0 1 1 7.5 16 A8.5 8.5 0 0 1 16 7.5 M16 6 A10 10 0 1 0 26 16 A10 10 0 0 0 16 6 z" stroke-width="0.4px" class="" style="fill:#990000;stroke:#990000;" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 1058, 914)" id="gfx-880ec575-45de-45ed-b068-da90c9938f71" display="block" class="djs-element djs-shape" data-element-id="880ec575-45de-45ed-b068-da90c9938f71">
+      <g class="djs-visual">
+        <rect x="0" y="0" width="104" height="40" fill-opacity="0" stroke-opacity="0" style="fill:#FFFFFF;stroke:transparent;" />
+        <svg width="104" height="35" class="djs-svg-text">
+          <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+            <tspan x="6.699112" y="14.75">TDCO Formalizado </tspan>
+            <tspan x="24.70332" y="27.75">e Publicado</tspan>
+          </text>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 351, 211)" id="gfx-11aaac38-7fe8-400f-93c1-4f8231fef457" display="block" class="djs-element djs-shape" data-element-id="11aaac38-7fe8-400f-93c1-4f8231fef457">
+      <g class="djs-visual">
+        <g>
+          <path d="M0 20 L20 40 L40 20 L20 0 z" stroke-width="1.8px" class="" style="fill:#FFFFCC;stroke:#A6A61D;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 311, 259)" id="gfx-bf9356ec-2e13-45a4-a5dd-231650f7585b" display="block" class="djs-element djs-shape" data-element-id="bf9356ec-2e13-45a4-a5dd-231650f7585b">
+      <g class="djs-visual">
+        <rect x="0" y="0" width="120" height="53" fill-opacity="0" stroke-opacity="0" style="fill:#FFFFFF;stroke:transparent;" />
+        <svg width="120" height="48" class="djs-svg-text">
+          <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+            <tspan x="8.577583" y="14.75">Solicitação Aprovada?</tspan>
+          </text>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 488, 465)" id="gfx-d9bd6a60-aea3-44c3-b43b-863160492301" display="block" class="djs-element djs-shape" data-element-id="d9bd6a60-aea3-44c3-b43b-863160492301">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="100" height="60" class="" style="fill:#D5D5D5;" />
+          <path d="M33.33333 0 L0 0 L0 60 L33.33333 60" stroke-width="0.4px" shape-rendering="crispEdges" fill-opacity="0" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+      <svg width="100" height="60" class="djs-svg-text">
+        <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+          <tspan x="5.391396" y="20.25">Posicionamento de</tspan>
+          <tspan x="15.76505" y="33.25">conformidade </tspan>
+          <tspan x="38.82257" y="46.25">legal</tspan>
+        </text>
+      </svg>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 1142, 880)" id="gfx-72a50859-afce-444c-98d0-b563ee2f5200" display="block" class="djs-element djs-shape" data-element-id="72a50859-afce-444c-98d0-b563ee2f5200">
+      <g class="djs-visual">
+        <g>
+          <rect x="0" y="0" width="86" height="70" class="" style="fill:white;" />
+          <image preserveAspectRatio="none" width="85" height="69" xlink:href="data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAAAfQAAAH0CAYAAADL1t+KAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAOwgAADsIBFShKgAAAY+JJREFUeF7t3Qe4bFV5P/7Vdu97yjnnci1RioCFRCXWoDHRiKCRGBV7jxEBRdREEC4IomKBAAKCSEeaYEWjRuwlUYixJEaj0cQSLLHn9//9NP/nnbvXsOadPefMnHPuvXPu+X6eZz0zZ8/uM2e/e5W9lhAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALuxeyqljtBaXymEWOQfroHkEwAAAGD97KGUer5S6iYhxC/TNP1fIcRvKYVh+GY+8yq9WGtN6/yCEOIBQoiQzwAAAACr80il1K1KKQrg/yulHCR6b4wZvDaB/Xf4gjNaEEL8zK7T9327vd8IIV4uhKj5AgAAADC9k4IgsIF7EMS11sO/nURF76smpbzYBnGb7HY8zxveOBhj7seXBQAAgBVIKU+2uXMnRz5INgDT557nUS79Hnz5KR1ot9EW0N3PtNaP4gsDAADACoIgONkNsk3wHv7tvg/D8D18+WkYY251Aze/cXC3IYR4KF8eAAAAVnYyC6iD5NalU2py05RLp8Zss3imXYdb5O5u026nKfpHkTsAAMCstNavcgN3W7JF4818/zpD63R63O3HfH082Rx783pPvhIAAABYgZTy1OUCutvi3clJv08IUfF1MR3P8z7F19eW7Hqb1z35igAAAGAFUspXLxfQKfE67yb4/qcQ4gVCiIivUwhxuFLqu3yZtmTr1emVUhRFe/CVAQAAwArocbKVAjoFWjcXbeu/m2D8SyEE5dhPFUK8XQjx7bYW7SslZ5ke30cAAIDd3Zo7Y5FS/gMPrm6y9ee2QVsURa2B2Obi2xrYLZfscrQe2obnefvzfQQAANid3dkY869hGH5lFS3PrX15gOXJzb2778MwHJvuFs3zTmQmJbcTm+b9E/lOAgAA7JaaXOz33KJwY8wlsxZXG2OoqHwsyPJEwdntBMYtfmcN2gY5dNYqfsXEcvU38/2cVhiGhwshviiEOIh/BgAAMFeMMQdqrX/mBktb7C2l/KkQ4vl8mQkumBRw+XRn/cNcOO8eltebz1L07i7bvD+Y7+xyjDEPslUHtI/NADCP4PMBAADMCypa/wUFPR5QWfpHIcSkLlQXpJTvsQHXXY87rSXI2o5fBkHTDfIt2x8mewNA8zkDsrQu62zz+0KIu/Edb7G3EOI6vs0mUVB/DF8AAABgV3tAGIa/agl+y6WvB0Hwdno0TQixTWv9VmMMBTo+3//GcTx87xafT3hkbaTofaXkDv7Stt/uNux6wzCk/XxllmUdfiKEEHcSQpw3zfaDIEBOHQAA5saCMeYXNkglSTJ4XSGXPpIo+LkB0M0lu+ux03kQpuRMo335jJTyY0IISh8XQlB/7V9vctfDGw9KlDPn27GlAXx62w2EUur9Uso3SSnPFkJ8iK9jhUT78rv8hAIAAOwKmZTyJzxYtQU/nmywtK82J96Wu03TdPje+fw2IcT1QogThRCHBEEw7bjoGc2vtT5DCPFPfL1tOXVejE8B251vUl/wyyVaVxRFdAyUqwcAANjlqFe24XPg7mNjKyUK5m7wd3PrNL0lOP6LUuo4IcTv8Z1YAyo6f6rneR+w+0Cvbk6dXnmgt39PCuwrJXsjkyTJSXyHAAAAdgmlFD2SNRb0Vkpu8Tq98py9U+x9cRRFB/Lt7gDdIAiObIrph/vh7hftj3vjYf92O6Lhxzkpaa2/LYSI+U4AAADsKg+2udNpG6W5Pbu59eJuvXUQBJcJIe7KN7aT3DMMww/RsbhB2m0dz4/JppaShdaktZ7U4h8AAGCXuW65INeWeI7cBk7f96nv9b34BnaRRwshvtmW83an0Xt+PMslY8yNfEMAAACrtWfTu9sS/2AV7tg8Yz1SlM7rxVsC2+C1yZn/gHL7fMVzgEZue517bJR4QLelC05Vwdh8TaKBY7byjQAAAKwW9bc+DKie5/1UKfVNIcRnwzCkHOSxQoj7CiFyvuAE59viZhuoeUMxW99M23ODnhDio/QYHF/hPPE8715KqW/YmxR+rPb43HNq31NLfach3Yv4ugEAAFbrwbZFuht0KejYwEPByfnsNinlaU1OvJUxhnqMG67LbSnuPnrmbos+C8PwTL6uOZYKId5jj6G5ERo5Lhvw7Xl0A7vWmm6iAAAA1ofW+hobfGxwtYHH1ge7DdfsfEmSXMTX5QhssTslezPgNiSjddobhaZv8yfxlWwQp/AqBFvy4E6z55WOt2n89xy+IgAA2D3cU0r5BiHE14QQ03aOslb07PWgZzdeJE5ByS025sXKxpj385Uxt7XlWt11Nek2Y8zv84U3EqXUU+zxuC31JxyvvYHBY2oAALuRLUKIlwshvkwXesrFNcXfX+Az7iCvcAMN5ZptztIGeDdA2cDUFMffwlfmCPl45Ha97vqNMT/2fX9eWrGvidb6sfZ43ZIIW9zunkff9/+NLw8AABsQPXdsjPmwc4EfXuxt0lqfzpdbb1LKb9tcuJsbn9SQjZLTUvt7fH2W1vohNI+bM3WDm5MexJfdyJRST2Kt9Ufe0/E35/QbfFkAANhAlFJP11oPcuNtjzPZV6fOeYc9uqW1PsQNriz33dpK2w3IzT5Ocr1dht8w2Hp5IcSz+UK7idNsYzh7rux5s9Oa0gsAANhgqDX0S4UQ37XFri051Unpu0KIiq9wPVCf5dPshxuYWlLbc+uPaestzt2W1vpyvtBu5iO8D3h+DoQQf84XAgCA+TYyaAmltov9pKSUeh9f4TqgR87GtrWKxAdHeagQ4tf2c3t89kamybV/qemgZXdGz9H/yB6/2wre3uSEYfivaBgHALCxPMKti7ZF0W2toZdJdFOwnga9nc24D23p0GZ9VAqxza0zb1t3E9j2Y/uyu3qMPW43Z87aFVzCFwIAgPl1VxvQ6WLuPg42TQ69efTrV0KIvfmKV4mK8P+bb2eV6S+EEAnlynkulF4pqDuPudHry/jO7M6UUte554vXpdPvIQzDjyzXSQ8AAMwXHggHAW6aOmwnANDQpGsmpTyb1jnLeOVtqWn4ta1Z7dhjaS3p62xXNoO78OoV/p3b6VEUUW6dBoChGyQAAJhT36bcKnXg4l7Ep0k2h0vLSynfxVc8owN93/+tDSq8h7NZUhPQbZHxP9tpfL32vVLqGWxfNgUp5Rn2XLjF7W5u3b63n/ObIs/zbK979Nrl2wAAgJ1EKUUDjoxdrHkPYislWjYIgiv5+qf0cLc7Vh40Zk1NQKde7ShoXUzT3EDO2g38O9+ZaQVBQAGRbmQy/tkGsUSlIW7g5ufKvcFzfxP0HVGiz52qmqfzDQAAwE5CAY8uzG25smkSz0krpT4lhNiDb2cCGiHtNNoeX88sJQU8NQGd3neVUs+009s6ozHG/CXfqSnsoZT6rN2W1vpbQogD+EwbxHn2XLjfOz//TmnGxBsuYwzVywMAwC7yyrYL+BrTj5vW6gfyjTXuLYQ4sZmPL7ueiRrG0WAs32n5jALTbat4TO1hxhga1c2uY/AqpaQShhfymTeAPe354Mc0TXLn9X2fGjQCAMAu8kT7GBcVv9pcbFtudpXp11LKr0spPyml/JiUkoIon2dHpZ80pQCHt3xG6bX8ZCxHKXVCWy7WfTogCIINVwSvlPrcam7o3HPhPAo46SYOAAB2sPvShdh2LrOaC/s0ySkG39npguY4abQ4/tlB7FxMUjcjuA2CmFuXzKsKKEkpv0qtyPlK5pVS6ijabzqu5lHEsWOalGxjSqcx49F8/QAAsHN03fpRe2FvC1RrSbswoFM6vjnW05xpv2DnYZIDlFLfaerKh8dhzxW92uOiV6ff+R8bY+7PVzaPoija4na2M20bCvsbcaodKF3N1w8AADvPoIX5LDmzDZiorQDpCyEo6LyXnYM2RzTjg/N1DZINZLZ6wu1Ct0n0GB4V928Ef0/HQ0F6luoW92aQltNaY7Q2AIBdhXp7s48h8Qv1bpaoA5xpWqPfRUpJ/dQPcp32XNhX3iELf287xnHmO4VvYA5tm/To2nKJgji7AaDGkAAAsAt07AV8UoDaDdPfCyGeK4S4hxCiaBqxPaAJarfQPG5phdtzHQ/qTa508J4Xv9tpzTK0/rmltX7ErNUiblG71po68rkDXy8AAOw8D3TrT2cpbt2dkps7tcHaDeruOZrUqxqvU3YSNZKbd/Q0wMjNCTuG1qSUukkIsT9fGQAA7Hxn8Yv0LMnNpbmvk6ZNGyjc1PaomH2lGxD7fpmAukuSk0t/Kj/p80hK+Z/u/rvB3ZbgOK3ZbxVC/AFfBwAA7Dpr7tyFN6bjj3XZIOA2GpsmsLvz2GWdIuyRagK7zbahUXdx+j4/4fNKSkm9/I3sP/9uKfm+bxsYAgDAlKgY9PwwDB/IP1gnr+YX61kSb0hHiTcYawuw9rE4W2c7KdE8bQGlbZ28qoDv165IzX4ey0/6vJJSXsWPgVIcx4NX+j6CIECjNwCAVfiQDV6+71NDrsfzGdbgPvzCvZbUXOwH73kxPKW2HHZLGntEbFIO3y1m5zn5Zda/s9NPN1KvcVLK1/NjYDdGNHIdAADMQmt9UdtFVSn1baXUMU3ufbXuQf2R84v3apJb7M2n0343Lb+p5TgN3HGGUuqlQognNb20/W7Tl/iiM9Z2r5lGXYj+sRDiCUop6pP9r4QQfyOl/IhS6vv2nLjB2w3scxLUT2fnfd4d5+4/L/XwPO9ZfAEAAFjey+xF1M3tsmE/fxXH8ZlCiDvyhVdAQXLN9eY2ucXuziv1rPaWpg/1mu/AOqGR1KjE4izP875p98cG8mnq6HdCmnbUuXlBI8+NHIO9WWte9+ULAADAZIfZOktKVIdsg5MNmLxHMmPM1WEYPpivyGWMOVBrfXHbI1lrSU7u/Bue550axzHlunc6z/NoBLfXGWO+zfdxF6VL+T5uAC9oOY5Ban4vthQFAABWcE9jzP/Yi6hbbNzWyIsCvZuDN8ZQTvX1RVGcrLV+led5J3ued47W+ruT1rGW1Aw/SsXKFEznhjHmgTTOe1ud/E5M1GnNRjMYStdNtoFi8/cSXwAAAMbFNMyoDeLrHXzbkluEb9+zC/hY0XXz2ceEEE/mBzAnSqWUreul4n6qe28dD52Srefnx8qPe1Ky54ot+1G2TxuC1vpN9pzYY3FvKoMgeAhfBgAAxtGAIWMBdUcnd3u2lbobnNzPpJTUsG2uewWLouhDzX5TaQUN5WkbDz6OqgX48bedh1mDuU32pqhpxLfhGGMuc4/LPSfNe2oXAQAAy3iGWy++XvXbKyVbZG+3R3+7dfZ2WtP3OY2bPs+2KKVutkHVeVb9l0KIs5uW9OQIIcSP7DxtufO2v9uSm3u1ga85l3dm+7YhSCkHY77zqh57LqSUNOTsXnw5AADYbh+6YDq5u13yyBUFt5YARUXVlLOdZ9RQ65VSyp/ZfZ9QXUHBiMZFD5tnw1/VBPvB53Te7Q1Oy7ITk9v1bJOo3n5DonHf3WNz22fYYxVCfF0IsZUvCwCw6QVBcC2/gLoX0R2ZJgWvNE3p9W/mvVWzMeb5QojvucdjSxv4M9ROov7Kn0LLB0FwFyHEp+wy7vlYZvlh4gGveTqBbiw2oiX3psatfqDzY6c1x0yNLHfJ0wwAAPOMOlH5mVvk3pLr22Gp5Sbiy/PWar3F47TW/+oEmJmDcfM8vvXXtkU8LTttCYndptsVrdZ6o+bQH+t2EkSB3L53b1zcz5uqjJKvCABg09JaH2IDArtg7pREF2xKvu+/me/bHPocL1mw52rGJwTOcFfqed7vaq2/Rp+545+vlNz2B86N2IYbF1xrTX20D47FvUGx59TtG4Gdn9uUUs/m6wMA2LS01q9xL6A7IzkNwqiY+DF8n+ZRGIbUjexgv90cuj1vMzQobOuXPPR9fzBAyTQ3VLwUxbmReBpf8byTUn7aPRY3h27PLf3ddl6a+W41xsx7w0kAgJ2D+imfFCxWm9wA5+a8nOn/KIT4Hb4vc+yCtqCyynQnvvLG69zgtYruZDfac+hbaL/d39w0vz97Q8XmfSRfOQDAZrSglBo08poheExMNmi7uX5WXPqphYWFuW741uK5FEDahlBdRXohX7ljpBtU9xzSeZ0i4N2Pr3BeGWNosJ/WY10pOaU8dtoCXz8AwGZ1oDFm3bos5UHdafhEHbBEfOMbwL2mCKbTpq/ylbu01o+xRc9uTnTK7VPJx0a5WaJ9HSnNmeaG0m18SPMrpeh3K/nKAQA2s6OnuaCuNiml3sc3uMH89yy5yBXSH/GVu7TWD3Xnp2A+ZUCnQXRu5uubQ/e3pR10XDaoT3uM7k2A1nrZGyQAgE1JSvkufvGcNdncpZvDlFJ+mG9ro4mi6Ap+rKtNU97cHDyhB70Vk+d5H6ShXvkK5wWN1Ef76QbwKZ8SaJv/QXz9AACwvbh2zUOBuoFIa/0FIUTKN7QBPWnWoNOWnPYE03Rn+mf2BmnW0gHf93+klHoGX+EKYiHEAVrrw4wxL6V+1I0xF/GZ1uiudCwzPBnAj2vw6nwXAd8AAABsR4+SjV1IZ01N/SYNVrK7NFgqpJS2nQF/nTkZY97DNzDBU6fNmdvkzm+M+VYzYMy9kiTpCyEo0QhmT4uiaJsQ4grf9z8lhPiB+6iYsx46xgP5Tq1WEAQ32H2zJTn2JmfWm5am3QcAACzjS/ziOW1ycpP0nPnefMW7GPWp/pQ4jq+SUn7ZGPMLY8zPpJS3RFF0qRDiCXyBGdHxPlcIQTcyY+fGJpvrFkL8CV9BGykl9QE/VcBz1j2SC+aPwdkcrv3bLsMfCaNgK6W8nu/TKt3Pbs8dOtduaxV16C/hGwAAgFEvogsmL2LmF2NKtnFTSxHqvHUa81it9cQxyp30Da31H/KFZ2WMOYGvm84nyz1T4J/WJ2yw5YF9Pbvtdb9z9v2veXAUrfUX3dy/u35WKvBzz/PeJaV8rdb6VBozXUp5npTyYhry1xjzbqXUB5xhagEAYIL96QJLgcIGIN4S2Q0qbm6v+fxMvsJdSWv9BicwLZvssfi+T32tr4kx5ghan/PY3iCxMeAp8E+Dqi5us+uwxdRuUGy5qVpVov3iQ8JSUOU7NIs4jl9q1+3+dux2nH0/bjdpcwEAMBcSN1A4F/Wxiz2vd9VaUzep8+RMG1CnzcXSfM3xv5yvbBUG433zZM9bs50H8oUmOKgtZztlpzNTJV4qQ6nZJg0FS0PAzixJkrtTXbzdR3uzaNffvP+e53k0HwAArLPf2sExnGA9cpF339skhKDhQefFE6ccBW2Y3JuXJtd4EF/pjKiv8ZEARskGYnrf9NQ3bePB19hz734H65V4QGff+XK93E1CNwHfoONnTz/YddIrjRF/T74gAACsHQ1PObyQuzkqHkTY31RcOi+oAdx/UU7YBo9pu251i4SVUl/kK56VUuqnvKrCvXFotkMtzaeilPp3WobWaW+kaD3rlUun5K6P3jfps3xfpjAoobC/E17/32znHL4QAACsj9/jdeb24utekNkF/yt8JbvY81Zbp8yPXWvtjmM+M6XUP/FtuMm56XgLX3aCQ9puTtYroNvvmG7ieI59lmFajTHX0jIUzPm+sf0/gC8LAADrQEq5jddzUnLrQN2LfhMEfp+vZ1cKgoBGHxvsW/Po1cixrJTs/E1wX2vnKv+ZpulgfRQgbYCzNw72XEZRRPt6IV94gvfa9dHys4ynvlyyOem2R97oVSk1VSmMMeYyd33ueug42fY2Yv/+AADzrylmHrnA2+TmXp3c+pV8HXOAGnGNlChMk2N3c6R2WaXUWvoLr+16WH308D2dS/czKeXb+Upa3Jmvgx/LapN7zmxO2k6TUq54LrTWtP/DfbLVAu426LPmpubnfHkAAFgfj+cXeJ5s8HEu/PPUEG7ACUDDYLLaoCelpJuD1TrSrqel+Lo1NTceN/IVtaBntPm+Dr8X+5m9kZnmhsauw13eBl/73vO8e/AdaVADuEHJwaTkBndbWoHH1AAA1l8hhPghvwjzCzILjJfzlcyBmvbNfY6+rc552tQcL/VzPrMgCL46bSClZIMo7XcQBJ8XQtyRr9NBLeMH8zrBcZBsi3I3eE57Q9N2rpxlf0t9vfMdoT7aqfc9vlxbcksAKK1HRz4AAHA7ahX+CX7xXS41F/m5y50LITpuzpW3BZg1Ncc58zjjvu8fY9fR1D+Prbst2eDZBL6fLNcojwZQcY+VB3a7vmnPQVsxvpPr/1HbY3xKqRdorX82zY2LG8ydfbqJrxMAAFZJSvmhVeTg5rHunHR48LC5WH4s06RVBnS60fm1DeQ8yC6X3Ny0s9xJfAMNGrVteGxuDp9vd9qGc24gd6Z/Rgix5G7Y9/27CSE+abfH19OW7HxuKUDTSG7sRgEAAGZDA5L8C7/wrpSawDGXY1FnWTYI6JQoKFGaNuC0pVUG9GHf63Y9vKi5LdE87nw219uc73+jwWX4hqi+3R4nzWs7BHL2ferEb4Jo+1LKU9j2qDTnNPrczj9tCcAy+7NiYzsAAGCMMfejHJ8x5ks2EExTXErJyeXSTcC8GsmhryWYU5o1oCulnmPrsGl5yo0uE8jGEn+craW/8y/7vj8c/MbzPOp7/0Y3wNrXJiAP0rRBN8sy+/6/hBAj9dvGmKOEEN91byBmfSyQz+t0IbyanugAAHY71BBsXyHEQ6nLUxoxLUmS0+gZ6jAMb1JKfd73/f+wF1QbbPjFdZrUFN0ey3dgjnTcgGb3e9qbFp5mDOhb6JE59yZilnNs99ENmJRsrtu9SdFaf6N5Lpy2aVF/6E+TUp4eRRGNSPa9WW5otNY0fvrlvu8/2j4fHgQBDfN6hud5P2jmGe6ju+w059fuS9u8xpifNDdjAACb1t72AmkvmDxg21f34u525+oG+eWSk0Of5wvvIIfu5khXW39OaZaArpQ60d2WW2/NA+CkZOezuWs73V0vHzBHCHGzUuppQog9+D419tJaP0wI8WwhxCuFENuaRKOgPbmpw6anHCz6+62e5/3a3bbdH3tj4dbZ8+OYlPhv1K6L1q21RjewALB5KaVePOtFdbWpCf6U85tnXR5weI53UnJvfFjwmiqgN4ZPC7jb5N+Pm0vl+8eD3rSpWc8PpZT0PPiJQoiDhRD3oZu+plGbHUO8K4Sg58kpyD9VCPESyoU3+/4zvl6b+P7Yv5e7YbLHSTdY7jG655q1G8CoawCwOSVJciu/iO6o1FyEqR51no3UobvBYppkc78UaJxc/iydn1RhGFIjr7FATcnNtTfb+I4Q4njf9x+ntT7U930atvULdj6ahwfSScluj29zPZNdNw/itrTABvBpqjuSJBlZ3vf9/1ymlAEAYLemKGBNe8FfjxQEwV35TsyZTtv5mBRU2lJLcf0sOXRyJ+rD3SkSH7mxaN7TqGlP4gs66CmCwY1B2/G0pZ0dzJ3i8u9orc8UQjxHCEF17s8TQlxIn/NGffz36jTCu00IsQ8/CQAAm8VWe6HdkRdym5RS9OjUvKPi5Jlz5pTcAMzWMUsOfSAIAnoWnXKcg3U4RctUpE1F3NMIlVJ/P8vNyI5O9DtzztHPgyB4Ft9pBzXWfK1dlpazv1NW/E7d696LLwwAsGlorR/jFlvuhPQ3fB/m0EhPcbPe7Nigw5aZNYdubZVSft35jigXS0FuFoPOY2Y5hp2RKOdtjLk/39kJ9lNKDTqhoWRvCujV9/0fG2PuyxcAANhUpJSn2oskr9PcEcnzPGpANe+GOXSbw56lHtrOb9fRTJs5h+5YFEK8mUZI4x/M4OJ5COhsH6iV/EyUUtSi/vvODdPX1nheAAB2D77vXzVLoFqHdE++DzsA9UT2B0197AlBEJwkpTxJa03dnw7f03T62/M8ej1Za02J3r+xpQ58qiL4toZczXKvpgAWRdHJtH1KdtvOftlHwWg+eqXHw54WRdGax4rXWj9yngK6UoqqDdzH3GZBLe3PUkp9eA3rAADYvWitP+teaHdC2pHuRo9bNX17D5ItmqX3vH7bfk6vbk7cfuYGZ7c71JWSW9Lh3hjwc+zeILj9APB9apb9HykljUw30h/6DPZ0t72rkj2/nue9n+8gAACszffpAmuLMJ0L7uDVDUI8IK0ifYVvfB1RbpZvb7dLSqlfKaXa+mNfScXX1Zbsd8y/6zAMqZj7ainlq6WUF0gpP21/MzbxdU1Kzfxv4TsIAABrQLlJ3gLa1hfznOI0Rc4rpBv59tdDmqYUaGYKKrtBomfNZ9FvWcdYsufQlmYEQfCTMAypB7k2+0kpP8jXsVJqvqvT+coAAGD1RnJtfJAMuqjbv6cdOnOFdBbfgXVAI3nx7ezWqWkdTu//lJ+MZdyRr6ctudUScRx/uulkpxRCHKe1vsWZ98tCiEc266Y2AGPrmpQQ0AEA1t/eNlDzolberSi98vrnVaSX8R1Yo/0pAM3SaG2jJ/Yd/PcMjcKow5Wx9bUlOo9ZllGnNbTuA7TWP1zm3D6jWf+7Wz5rTU1Ap2fLAQBgHR3s+/5NdKG1gdFtyEUBf9phM6dIy/VqNjMp5d/ada/jPm6IZBv+SSlpRLxp/C5fxwrpAVSbYYyhIVAHQXiZoE6P1S0IIQYDsayUENABAHasO0kpXyOE+DFddPkz6bZ/8jWmh/CNrkFKgcGWJLjVA7t7Ym0eqFHjNChAj62LJ7oxUkpd1yxzRlsbi5b0qmZ++v3wz8ZSE9BpXgAA2JGUUk/1PO+zvBh+HQImjdq1Xvaz66Wc4zrs24ZIvKOb5sYr4CenBY2KNra+CekOQoi7uI//rRDUfyuEOLDpPOfnLZ+PJAR0AICdj/rGvlBK+UueY19loiC8XqizlZGi9hWCzm6VbF16cyMzTbey9F3+hq+HJ2MMPf5HN3XUactg2kqlH02Atn30v4J/zlMz/7RVBQAAsI6olfOp/KLe1pvaCokGG1kvD6Z1ukF8mTre3So1AdENsvT9TEM145rTwC7/xjvaoRHPml72/tjdVlunOzw1+0Ldssae5w3q3W2yvw1a3vO8bzejqq3nzR0AAMzo7kKIW9zgTRdy95n1FdJ69rl9b7vNKW8mdue02n7iY2PMfaj42xjzLfsYnDHmRXRObSC353mlgE6DyAghDpNSXkPT6GbL87xfSilvCsPwWOrJj+8AAADsOpEQ4iN29C9bl7vSBb9JlDtcL8MRxNzgs7sne5xNsLTTKVe9no5zu6K1217uxsmWGLBOiOjpCWqMBwAAc+wjqwii9OjUeqFc6UjA2Sx16Kw0hMYBX1dFUQxH4LPnd6WOhVgVwCDR74OqZXzf/5JS6nnNzSAAAMyZkY5KeH3shHQ/vpK1kFJ+wQaTVdxcbMjEi79936fi7fX2Jlq328rd3eakZEtL2uZrvqOfSymp/pwGigEAgHnRjP41uFhP+Zz6wXwda3Qordcthm7Z5m6V2M0LPS62ntUYA1EUXeIGZfvdtgVqvm98GiVeF0/J87yPUH073zYAAOwaB6VpOnYBXyb9BV/BOriaAs1y9bu7cRo8YrbepJQftu0SbBCf9fxSUTtfxm3tTq/NDdhn+PYBAGDnow5NhhfslXJwTo9i60pKeS2tf1IOcXdK9hwbY07g52Ed0TC3Y8X7Kz2P3uxX6zT3t0Hvnb9pABgAANjVgiD4KL+At6Wm0dSlfPn14nneNr7N1SQesNy/eY6zLbnz8Bsc+zev86e/3c/o1VYf0KsbWKWUvxJCHM6Pf5391A26/DjWK9FxeZ5Hg7oAAMAcuGjaumsp5ef5wuvJ87z9hRDDAVtWk9xOVOyjee70aZIbAOM4Hr7nOVw7n+2gx75SnTXPHUdR9Csp5SVCiCV+3OuMBloZu8Hgx7WW5NapSykv5DsAAAC7gO/7b7cX6ikv+DtD3AwE8+ymnply74MkpZyUTqJE82itz7b769b78tx7W3Lrnt0bHc/zPqaU+rjneZ+IoujjQoiP+77/MUpa60ESQtA8g9cgCD4WhuH7hRDHG2MeyA9wR9FaH2pvLOz+N4F37FhXk1pKMI7n+wAAALuAlPLT9IzytLn0de7+dUfZm4IaHdOkx7CmSRQEbYDnG5hjg2fQ23LoM3zHE5MN6M6ND3UXCwAAc+BHdIGeNgenlNrR9b/rYU9eXz5tMKNASEXm7k1As+yGYIz5Oz7KWlPXPXasa0nO+aFBdgAAYBd7KF3o3bpffuFuSefylcyhvdyBZ2wvadPetFByl99gOfSf2v3O83x4DPwGZ63JqcJYbT/0AACwXrTWV/EgvlLQi6KIHomad4N+4t1nqWcpdnc7unHOz0awN+07rzO3x+PepKwlOQ3+vsd3AAAAdr772ws0XfBnbEDV4yubM3vxXPksAd0uY1+DIKAe3eaeUoo6/hk5Xrqh4a3z15rsTVLTWxwAAOxCmdb6m7MEOTd5nvcMvsI5s9d6BrBmXXNPSkkBdmz/eaLv3X73bt06Haf7eJ99bwM4P6fGmJfzfQAAgJ3nDkKIr7oXd36hXi41F/d38ZXOmc0Y0CtefTJNssXwbXXs9tE9Cuz2czt/E+zvzncCAAB2jkcYY37ELsozFck2jyr9kq94zmy6gJ6m6fP5frclN+jz6gj7e7CBnC9r52t+P1QNsd7juAMAwEq01me4jaLaLtht0yalOX98bdMFdCHEzdMeM83HO4iZtCwFeWPMt5RSn5BSXimlfLUQ4git9SP4DgAAwI61TxAEt7oXc/c5ZaeB09jFvC3ZXFwcx9Qj2rzabAG973SAs2yy89hGg05x+m1a67cKIV6stX4cPV8eRdEWviEAANg1niul/LUNSvyCT32d28DHP1suObm7dR/Le51sqoCulHpJWx34pMQaQ14phLg3XycAAMyHIo7jG+1F260jbwvcyzWM4onmsfWwnuedwTc8JzZVQPc877u0n9OUstA8TUD/gud5aNQGADDHHpQkyXdsIHIDuJszc587X64OtS0581LjuIrvwBzYc5bjWSnNc0BvHiGc6fsTQtDjbTQADgAAzKm/shdtG8jpQm9Ty4V95tRygzCPo20NhhC1+2pvXqZ57t6dxznW/+IbmBdSyn9xnyun5DZ+dEpT7LQdOgQuAACsA9/3z6cgxIM3f0xtrcl99EkpRcFu7nJ7/Fhn6faUzp9tNEZVDEqpW/j658Sj3f12S1rc47dVKc3rgXwlAAAwf2jc7eGFPE3T4QV+mvrVaZJdn80RNkHkFL4jc+AWe+NhAxq/0ZmUeCmElPICvvJ5EATBZ+nYnHrxwav9run43ZIaIcQNfB0AADCnpJTfpsfSeE5tlhzqtMkpzqVORu7E92VX8jxvMC64m6YJ6G7RtVMSQTnhueL7/p+6+81v2NzjsEXyWuuH8vUAAMD8el3bBX7StFmTvUHgRdpSyuv5juxid+Gt9qepQ3fbGzTH+E2+4jmQKqUGLdt5Z0H8psU5Bz/hKwEAgDnmed49+GNo7mNrOyJRIGm29XC+P7uS53ln0v7RsU8TzG1yz5XneY/n693V3OPi++zeaNlp9N1orT/H1wMAAPPvG/ai7jaUWo9EAcMW4dr3NogEQfBtyj3yndnF3kf71pZ7bUs28FOjOGMMPTUwVzzPo05gBvvYNNgb+T7c74le7c2dUmreB9QBAIAWL7LBli7mNpBNE9CmTTZg2G3Yvz3PO5fvzK6mtb6C7/8UaV6HiP0S3ZzwBn82uf0LsAD/Tr4iAACYf7Hv+z9vLuQjF3wbAGj6cgHeDRSzFFc3885dIzIhxHOklFSPPNLq3S2WpldjzFeoH3O+8DwwxpzAzzdP/Lui77nJpX+Krw8AADaG022wso812aDFL/r2b/u5O3iLfW+Ld93llkk/pd7a+A7NgdLzvOcKIa4Jw/Cfm57ufhwEwReEEOdqrR/DF5gXcRz/Sct5bk02d85u5ugGDwAANqA9KADbIthJLdx5oOZBe7lcfFuiINJs64tzWJ++IWVZtg/dJM36XVCydehNRzlz1WgRAACmRONX2yBrX3kRvBDiX4wx75NSnqW13iaEOEVK+bYoij7EAwj/e6WUJMl7+D7BzHL6jigwT7opc5NbhdDShuIDfOUAALABeJ53gBDiZ1JK6rr0Oq31aVSX3HQwckc+f4tYKfUUz/O+zgPHpESBxO0aVmv9Gr5SmMlNdB55ycmkRMHbbRhHr3QzQEPlNvMglw4AsIllUsrrePBYLlEwaZ5/pgD/Qr5CWJkx5lI6lxTMZykdsQGdzn0cx8PpzU0BPVrY4dsCAIBNJAxD6tN8LIC4yX022g1CCOqzMcZc7QThQWqpLhlLbQPx2O+CXpvHGW/m2wMAgM3nYh5EeHKDOb3a90qp5/GVwTgbzJ3zNnWRu13O/Q74jUBTenIy3y4AAGwyxph/dutn3UDBgwtPSqkX8fXBCBoRbey8rWdyAvwf840DAMDmcqgNDjbn6DaEWylFUYTc4bjMNoDbkcnNrTcd7dyZ7wgAAGwiWmsahWwQ0G2HNNMEdSdHfxFf5ya2bxiGw/73d3Ryn01XSlF/AQAAsFn5vn+OGySmKW53UxNM/kEI0ePr3ky01o9reqwbO0c7KrnVJE16C98vAADYPJ7hPvPsdhc7TXIay31Pa71Zn40eDINKpRzTdBqzHon1ETB4pQBP/Q3wnQMAgM3hkbY+dlIf8cslN0dPy/m+T7nEhG9kN/UArfWX+AA4s5ZyrDbRs+kTtnV3vqMAALD7oxbSwyBOAYI/HtWW3KDv5kqbZale/ol8Q7uRpSAIBo+kUbIBPU3T4Tnk52tHJrt9Z7vUsyAAAGwyR7iBwc1tLpfaghYta6c3r9/0fZ/qlncX1B/7cPQ7t5912yUrfTZLCcdqE21nwnf1bL7TAACwCWitr6LAYHPl07RwnzY5AeeTQoj78G1vMC8WQvyIH+NKyb3xseeY3wzZ8+SWjPDqD1uUz4O4O5+U8p18pwEAYJMwxgxbZs/aIG65xHLqg1ff9z+ptT6M78Mcq4QQf621/g93pDt+rJOS2wqd17Pbagr3Born7Hnwton2gc6ne2OglKJqDnoGHgAANiFqET0STCgIzRK0JqUmgI9McwLUt5ocLxVhz6O7SSkvVEr9ih/XtMmeTwrcbhsDJ8f9VSEEPe73Q3c53mMfzU83WjZ4u0GfNcC7Fz8IAADYJKgzEjcXSMFhPYK5myhAublQN2BRwJRS3tjcWOzq4E49rb1ECPGZ5vGvkeNwz8s0j6bZXDS9bwLzt5RSfyGE2ItvmIbANcYcb4wZDG9L27bbZ0Xqg1eaZs9pcz7Rtz4AwCZ2kBu0bLCwwYMHqFlT2zp4jt0mp275/UopatS1D9/ZHYAerXsENXJTSt3KH92z753xxyce13IpCIKfCSEokE/r0b7vf9zdB3q1584tZm+K3d/EVwAAAJuIUuq9NohRjtMtcudBabWJepGjVwo8vCRgysB4qxDiMmPMy7TW9Hjdnvw4ppQYYw4UQjxZCHGqlPLTtH17rHxf3HHI7ed23mly55ScXP4j+c5M6QAp5eW0Pd62gabROfQ87718IQAA2Fz2Wi5HbgPxWpINfG7LbgqQfFuU7PboMzu/LVp2c6RNYPutEOI7QoiPSynfJYS4RAhxRjNQzBuFEBcaY94ehiEFu08opb7vbodXKTS53OF0vt+8Dtzum/v3pKS1Ppif+FlFUbRFCPFaY8zPWGCnm52Izw8AAJuI1vo8N5jboEmBa1LL6lkTLxqmV15szHPt/L3dR/u3vQlxi8dtQKa/3Xprm+w2+LbabjDs/tn1uzc2POCvlKSUp/LzvkZx02fA17XW3xVCLPIZAABgc6mmDdo28LkB0/3MvrcNtHiOv207triYT9+oyb0hcI7ra/ykr7MunwAAAJvPK3hQaks2ePM6dQpa9JkN1m6Qp2lu8bmd3wZ8Xty9kROdl0l18E3DPgAAgB0nDMMf8OA0KdniZQrKtp9yFrjGplGiwN6WO6dEQX3SchsxuXXudFxKqV+gbhsAAHa0p7lF6CslXqdMy7mdnLjPlxtjqJHW9UKI06SUF0gp/1Zr/VMKcjbo7W6BnI6HzpGtj6fpzdjwAAAAO04Yhk/lgWlSamv81TKNGmf9Jd8Oc/+mIddwOV6Mv1GTvbFxb5LCMER/6gAAsOPFcfwnQgjq7GQsQPHk5jztKwXjpniZAhf1dT4VKeWraXn+TPVGTXRuKIfeUrVwMT92AACAHWW/5lluHozGkg1cbPoxfIXT0Fo/RAjx85b1behEVQ/2mMIwfDc/bgAAgB2JnmP+Ag9ONrnFyfRKAcsY8x9CiN/nK5qF53n3pqDOt7fRk9MugQZdAQAA2KlCYww1ZBtp4GaLkWmaUz/8d0KIHl/Baiiljncb5vHn2KdNbp0+a6A3Ns2t57bb4Q322jqmmZRWmA8AAGCXoIZtv3UDqg3qTcCjblXXEw2M8l+0frc3NvcxuZYgOZLanpN3nwtvjuUH1CueEILGYD9Ia03tB56rtaZe3L5sl3OrFWa9qZiQlvgBAwAA7Cw0nva/2VxqE9D/WwjxcD7jOjnVDcZuqUBLgGxN/LE6CsbNzQD11PZYvsEW+2mtP+2ui79fZXog3xAAAMDOlAkhrmuC0j+EYXgHPsM6erANnJQzd4u7p8mh82SX0Vq/im9oJVLKN7jrWIdc+tP4NgAAAHYFKqLeGX7Ng+G0Pcm5j4vZInatNT0at1rbptnuSqmpqz+JrxwAAGB39i9UxJ4kyTAY8gC5XLI5e3qvtb6Gr3xWUsqz1hrUm4B+OV83AADAbksp9TEbCN0cd0uPdBNTM1AMdZTT4etfDaXU52e9sXBTE9CpXh4AAGBz0FpfTYHczRVPm0O2j5k1fx/L170Gd5FSrvo5+Sagf4+vFAAAYLclpXwjBUG3lToPkMslJ1ef83WvhVLq6e5+uftmp7nPurs5+qah32/pGX++XgAAgN3VsbZvd94JDA/ebalZ5kK+0nUy6HDH7k/bzcakqgGl1BeFECVfIQAAwO7qcF533hY425IzH/VLvyNkeZ7/e9s2eS6dUtNBzge11g/jKwIAANjdHUTBkIJ6HMdjQXulpLX+LF/hOrsvBW23oxnneXf3b2rVvi9fGAAAYLO4qxssbTewk4qyWTCnV6rr3tFOZMHbbvvfhBAnCCG28gUAAAA2m9QGaAri09adN4m6pd1ZPtNs8zYp5dmUc+czAAAAbHa/dAP1NLnzJr2er2gHupMQ4lA+EQAAABpa64soQM+YO6e0J18XAAAA7Hqp1vqR9LiY53lfMcb8HzfIu++NMR/kCwMAAMD8ogZnD1NKHSOEOD0IgoullO/ZgUO6AgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACspyiKXqy1/kff979ojPnHKIro/a02CSE+GQTBO7TWpxpjHkj9ovB1zMoYcyVtLwzDL/q+P+vz1YEQ4vNRFNG+fcH3/UtpmHE+0xQe7/v+55pjvEUp9Xg+wwoeqJT6Ap0zrfXgXAVBQOu6NQxD6jb1Js/zzhRC/Fmzz/PgvlLKS4wxNKLa/yel/JXW+ps00IrW+mA+8xRCpdTnlVK3KqVuMcbcQucyDMNbpZS3pmlKr3Rub6Fz1Hx+OF/JFO4gpTxdSvlVY8yvhRD/Vwjx/TAM3yeEeN56jcNujPnL5vu7tdnfF/F5ViMIgquMMf9Ev3cp5eD/i7ZBvx+l1M1xHF+rlHqpEGJvviwAwNTCMDzDjn3tdkFKf9uOTewAIpS01v8qhHgSX88sfN+ni5rtMOUH/PMVJHYIT2d/Z92fXEr5Y3tMzb68kM+0gkPcMcPtqx3UxD2XYRj+aBX7uJ7ohoduLka+S7u/dBz02ozkRl2+Tiux58D+VvhQsO75oXnCMKTn66fmed6TjTEUwAfL2311918I8V2t9R/yZWdE5+hbdqz6Jn1XCKH4jLOiAM7Piz0n7rFQyvP8nUKIBb4OAIAVBUHwJveCYi8w7MI2uJDaQEoXoiAIrqQMPl/fNKIo+qKzrVkDeuzuJwVOY8y36LrJZ5xESnlKSwCaNaA/yj0/7j7xIB8EgZ1npmC2XrTWJ9O+uTdCdBNj99cd/U0IcTRffhmJe/zujSFti6+/+XvqXK/W+o9oOf5btOeUjQhHgXDVaEx3exNmfxvN+ldTcjFCa00lEyP7726LzhkNpWt/J1prGtWuz9cDALAsN6A3F5SHBUFwZ5s8z9tfa32IEOI8IQQVdw4vSsaYd62muNsG9Gbc7f/in68gsoHJ7RpVCHEUn3GCvjHmF7QMy63OGtDpnLg5U1qeRlKjVMdxfG/P886w66eLtlLq/wkh7sJXtCNFUbQHFa/b/cjz/MtCCMrNZkKIit5LKW9ocosUSGapHhgJ6J7nURH4nd1EvyE2LecrmURK+c/23Pm+/wvP854mhOg1N5IHCCHO0FrTsVEOfj++/CyMMdfa7zKKIqqOGLwPw/DdfN5ZUZWDPUdxHP+o1+vZ3wl9B3doqiH+xc5DN0BNVRIAwPQ8zxvJoQsh9uHzWEEQ0OAg/8oC6cv4fCvJsuyLNvdqjJk1oMdujtLJ6VCxNl0glyWlPIfmb4qYhwHZGDNrQH+ULQKm5ZVSz+UzEKXUCXSs9iYkCILT+Dw72F/S+aLtN+dqUpH6vYQQd+QTVzAS0JVS1/IZVsv3/X3c31kTzMfQDYvneffm02fU1Vr/hrbXBNNX0jbphk9r/VshxCJfYBZuDr0oikm/924URbexUp0Vf88AAENuQG8uoHfj87jCMKSL/n9TgGhydTRGd8nnWw41iHPqDidd4CYZFLnT9pv0f21gllKezGdmfsfzvP9H8zs5Zlu0OnNAZ8GsNaDTfZBS6jd2Pt/3P85n2MFe55RE0E3PehoEdHtjY4y5js+wBn/SnC+772vKga/gGKfq5Sfb/y08qgqy1SZ/xReYRdMY0N5QTfy9SylfbbfZ3AA+hM8DADCR53lvdAPTcjl0yxjz1zSvUzc8UzCM43hNAd3ZLhUhv8FeBJVSv1quQVEURVTvPwg+1BI9TdMv0Hu60DZF5rOYNqDT+fpuU2xM836Jf74jRVG0jfbP3vQYY/6Az7MGw4De/B7WLYcuhPgDt2GhMeYEPsN68TxvUNxNQTRJkjc3k19Pdfd0bEopehJg5qolywb05nv4Pv/c8WynxId+L4fxGQAAJgqCgAf0aR6dWXQCMtU5/i2fYTluHbrWeuaA7lwcadsHaq2/ShdAuhhqre0FmbsHLWNzq/QInlKK6pPtccwa0Efq0D3PmxTQfbeKQCn1CT7DDjZojW/3tQnsVJJBdetrNfwumnQNn2ENCirZaAKq/c6uburO1xM9ijmsEhFC3KeZvr/7/a4lt+wWuUdRNLERaPO9uOfzoXweAICJKKA7xY2UpgnodJH6dyeYLZfrGJPn+SCgN9udOaCz/aUL8MFNLpsCFhVvU13/CGPM+52cJA1HStO+5KxrVQHdSc/hMzT+gs1HN1A7kwnDcNjgilJzHn4bhuHfNftNDbRWYySg+77/eSHEM5r0dEpKqad7nkd/35cvvBIp5UW0XjenTskY8xUhxPHrdFNymf1daK2/7n5A/TPYz5qbiVVxG8U1RfltYuoTwNke/Y5nqsoCgE0ujuNBDt25aE4V0OM4/gfnAkt10bMUSX7Reexo5oDebNNu2+aoPtlclClgjeQUjTEPsvvabPPuzfQv099JktC0tQb0Z7PPqbX4iz3P+x+7v0EQ/MbzvMG2d6Zmm/9ub17cx8Ca6gtq9U8B0vBlV8Bz6COPwLmlOGEYUmPEWWVBEHzUXZ/zaNf/pmlK55WqUTp8wSnlvu//j/0thWF4nPuh7/svtttWSlFr+tr9fFpuQDfGtN383j2KIiq5GfxO6H+RnjzgMwEArORN7PGtvfgMbXzf/6xtGEe5vVmCAbVyd3LLMwd09tz0IKAbY37f3pQ0F8Xfswukafo5u72qqi6304ui+KpzwV5rQL8tiiLqdOdrUkqqcx084ucU5VI6na9kEt/3D1VKvcsY8256PJDeUxJCUDqWzz+FVGt9uud51OjLnvvBK33/TfUHBZVZ+hYYCeg2gLO6b/v+bL7wlKRS6vlhGH7DrpOV0NANCgXJsVKZlSilXuCsk3LEvJV/v2npbrc1yzP6Qzag03mhdVFJgOd5X/N9/+vGmB+656v5nf6wecQPAGB69Bw6K9KcNqAPL7BhGNIFaGq2Dr1Jk4ogJxkEEeeibnPoFNTfaS++UsqPNJMHjdeaRnOUyxo+tiWl/ApdQJvANmtAH+tYxiY3iDcduPxGa33KLKUYSqlj3PXY46IAs8bHw3ytNT1yd4Hv+z/j+y6EWOlJAddIQA+CgKowXmqMoW5M6ZVuPI71ff/YIAjW2pMbfb/UXuJUz/O+7ebWm21/is8/heHvUGt9M/+w8V47jzGGqi5mRl282nXYm2fndzryHQdBQDeZ1N4DAGA2Lc+hTxPQ8yanYZf5NJ9hOZRDt7kVpdSqArqzbfcZ5H211sNH0ajhmzGG+uW2F0zq/nQoy7JBo7jm5mBdAnpzwf6tlPK/gyD4B63164QQd+ULr6TpR5z34kbrpbTq+lwm8n3/5bROe46aXvemNRLQpZRrudGYBd0YPYYen6Tvzrnx4TnsieI4phIc+7ugVxpT4HhjDFU92HRcGIbvcRvmCSHux9e1EptDp97g6NXeiDQNOekm8z/DMLxRKUXdA3t8eQCAqcRx/CY3lzBlQH+mcxGnCypd/Gax5q5fnX0eFq0TrfVFTqvoYWMwrTXlRqmXsaEwDIcBfR2K3J/fDBJCac0D2FCNQNORzzA5f098NG81pJQX0zE0JTV0QzRt/+UjAX2NJQerQZ3NuEX8s7REpxKK4b43N5fuUwvuTeMwRVFE52ombh16EARUPWB/J7P0ygcAsDzb9asTIFdqFJdGUfRvzsWOchi/w2daThiG/9g0RKM0c0CnbTc3ErT8SEAXQmxtugO1F2CbuzqJzUfH/iXnONYa0Ce1cp97cRzTDdngnDbP8k+Ld/26UwN6GIYPcLZNr7/P55kgiaJo2I0xr5N3p1NyA7uUkpabqQc3G9Dp/GqtacAXAID1J6UcBHTnorZcDp1yZDfZi1NzIT2Xz7QSGnLUWcfMAd3ua/PKAzod0+ttjqs5JqrjH7sIU0B3Lt67a0Dve55Hne9Q166TDIqVm+P4e/7hMkYCujFmPZ9Dp2J1utFYrnOVY2wuW0o5y2Nez7L73Bz3E3j/86wPetoH9/dEQ7ZOzQb05gb0e/xzAIB1EYbhsGOZJifS1vXrkud5z256zLI5DZqXAjNd1GdCY0E7gaDtMZ7lRG4Vgdua3VFprX/qzNc6cItS6kvOPDMHdLpAO8vPZUBXStEz97Zu/8xmsBaLRqijbk2Hx0EN2JzPV8ID+nrV7ZMX2QDq+z7dRPLv+WDf939Jnzc5aZpnKnEc003LYDnP8yjArlTFQDcX37F19UEQUCO3qdGY8PYcI4cOADvSG6m40mlY9PMmGP6UGh15njccecpelJoLE13UtvKVTcNe4Jo0c0C3yzY3FfxCbx3o+/55RVHQkKWtrcvDMPynJhDReo7gny+HWoq7+6GUmruA7vs+9X8+1jGL1vpbxpivaa3/j1vcHATB15pSmGkltvqDcsrN7+hXlLTWvwrD8Jee5/0yCAIaKe0Xxpif0SNofCUtjNaaAu3wRqPZxm1hGNKTCT93z70x5v/M0DJ8X1rOeVRzqkcJtdaDftadRzWXK/EYQf8r9jiUUv/BPwcAWBdu16+2sxd7kefjUDfTqQ6RiulnufCPCILgFqdB0qwBfRBEnIv58LG1WSmlBgG9Oa4j+ecrOCTLsuF+CCEmdf26S2mtH9dUOQwDO33PrKU1vade0lZqP8FRD3MjvxG7jSb365Zg2ESdtUzj7kqprzTf8bAe295AONui3+OhfOFJPM872z12z/OmvRHYuxl5zZ6zSV0Mj7GPrTU3jv/JPwcAWBdSysHgJs3Fhi5Y9AjT4LVJv6AuKY0xf2uMeclqc+WuKIqoi1B7gZ+1TjGhx6ycADIph74iGvXNXqBnzaHbx9ZsoKEqCT7DHKExyGlAnVuCIBieu+a4v6W1pgFcph6n3EEB/bf2xsYGc7cRGSU7fGvzG5ulcxatlHqqEOLDSqn/a9dPr0opGvHvoiAIZhlfnlqV/7A57t8YY2ZqsS6lPE9rTWOv0/I/blqqT+PztgRMSvkd/iEAAMBqUONAaidBg5xs4R/OMQrG9DQF3cDR63o8GggAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8ykoiuKsJIpeReMWdauKhuFd9UiGAAAAsAuUZfegJEn2D8PwDmkY/02VZDSiIQDsTrIsO0opdbzv+6/I8/wv4zieOEyo7/uPjeP4hDQMX1mm6Ql1np/QKYqH8PkWOp2HxkHwxl5dn1tk2YsiNtpWlmWdIiu2darOSVmSbUui7KQti1tOpJEj3fl69eLjsmxLx51G8rxz37qu97j97/w+QZDvOTrXdlGUHibEnfjwk7osyydnWXGe1uatSZIfsXXr1ojNM1AUxb2Lorgzn251Ov0n8WmNOo7jR7gT0rT4M/dvssfiHo/rVb0H8OkNtdhfPL6u65EhR+mcVEXnpF6nd3Kv09tWZMVJnapDQ5OOyPPqL/g0EvnRY92/u3n1hDLOT1zqLW3rZNW2PRb22FZl1Um9orOtKIrKnZeUaXlQVVRnVkVxaVUU26qqugOfZ1ZRFI2dmzRK/6zKqvvz6Q1VlvXxQnRoVLehPM/rbtk9MY/zE6useknkRzSG+diIaTQcblmWd+LT23Q6nbt5XnJPPt2K/OiwXOT12PQous/I7zSKDszT9IQyz0+oy/KE0A9PXGjOuSe83x1dertu3n0Cn8ZVVVWUeX1klmRv6dbdcxbq7rMWxELC5yNVlh28sND+mdXtdveKguCUfr9/SZ7npxtj7sPnWU5RFL9njDmx3++fSK9pmp5YluXT+XwAsM6MMe+MoojGHr+jEOLAJElODoLgHfR/yecNguD6LMv2GiQ/29v3/b0pOLvzLHQ6L+8U1Ul0kaFxnLMwvH+3KEYuVmma7tfr9C7MsmxvWs+W7pbBqzsPiYLsqsCPL+fTs6x4SVX1Hmj/7na7e4dhfM7oXAPaM/G72LQkjpN3el7wrDRNuxQsy7J8dBSl74uiaGyYz263f3Rd13/Ep1tFUV6RJEmfT+92+y8uy85j3GnGeNe6f5MsLa7s1L138+mkLLuHSKG+HYpwJGBWSbJ/p+xcSMfdzbr0HexD59KdhxgT/HNZdl7Ap0cmGjmndV1v9YW/X53W+0Ve+O7IRPer03S/hWphf4p97rwLde/cbl2fvlAs3HlpaSnO8/zAJIzf1SmKh7nzzSrwg6v4tLrqXlbl1Y18Oul2u48SQn2H30z4vr9v4ifnFkHwO2WS3KNb1M+KTPjBDgv8dV0eFQTBVPscx9k5SZJfxKdbRvuXVHl1CZ/e73aPSdN0+Dulm43U9/ejfUzj9PiqqI5J/XRw3pv/lxF1VG/Vwnw/CIKJN5Rl2f2DJM7fkaYVbccURVH2ivpxSZIs8HlJ4Ad/nwbx8/h0K0+Sw8MguLYsS7qBoe93zyzLzk7T9BV83kmSJDmqKIpnDK8VWbZXc40BgB1JCnE1nxaG4QPiIBq7wMZhfB2fxmV+9GE+jaNg0S3L1/Dp3NLC1kuX+nd4ReSnj3OnZ0nxEvdCSeqy8x66oLnTyrJzaFV0j3GnZUl5bhzHB7vTBtOzbJ+2wJol2bIBPcuqR1ZF72V8umdCWtdIzjAw8fXu36RXdq5e7C6elab1vvyzLEiv2qO/x9u2sKBFAWCx7r/WndZmsb/0tsAE15fhaE40MuPB04r96DIKCnw6qdP6cbSvfDodbpEXn77TncZKQqaWxOO/LaP9K3qdhTf5wqdx1UeUWfn2PMkv4jc7qZ/uW2f1ae60LMyekgfJke60JEqOLJKpbkLSOEqvjIL47W03uSQJkwtCP3555I+WMvjGPyYNR3+nVhbHz1iseyO/a65b9E/b2t/65DIu38A/I4UoysCLxn73kyRJ8odxGL6sUxTv458RuqH1Pe9DvKSMSCnfvlzpnSvP8yNpW3w6AOxgRptr+DRipKILxUhxaxgEYxddroqzj3Y6o7khjgJ6niQrBqQiq6+golXPhDdSbtpOr4rqJVU1yJEMJVH+wihKR4qSjQyuYCUIKg6yjzt/j4jC5D28xKHf7R8d6GBiQG/27yZ3QuZn+wRe/CZ32mB6UrUF9Gu29rbuuXVh67nudLq4LtT9czp558Kqqqj0ZKgJ6K9zp7UJ/Ojybre7JIUaKRlItwenVnVaXU6Bgk8niRe9f2u+daxomfSq6uXdqlqxeHiStt9WHKVXBUFw1yKr/sadTuem3104p1N2LqjC0ZudNE33zaJsJKD30uqBRZRRY7ChPMmPLKYoVciT/Ig0Sh9TluWhdVkfzT8nSZReTL8Do7wbUnH777RbVcdU7MbTioP4mUWU/jmf7lBGmHfSm1CN3xwS+s13q4XH8+mTGKmv2JJt6XSK6m8WqopKX0aEvv/XRVG03mQURXFAXdfn8+ltgiB4IQI6wC4QeGasGJj0ep1T0zB8sDstScIbfF8/yhf64IWy+6jM9x/lBlpShekDO3nxsTxMnkyZFPcziwJSneU3lFl5SBlnh5RRdmgWZmP1yLHZHniyrLt3WXSGucpO0XlJGqYPcucd1CPGuRsUsk7RG8mJFkFx59hPx0okrF7ZeVORFCMXojLKju7X/eUCuujkvTeWyaCIsvm784YyKe8xOhdlo8xYQM+C7ftTJvkNbg6311k4ZWFhYf88zC5YqpZYQE/365XdGzpZeWg36x6yQCURWcv58yO6IRJZnD1jobcwzKEaYSYG9CotJgd0P/4sn2btsbh48GK3u+JN2iRZOF56kUXplfTqm4BuOofnpsiKV1EDr15n4S28yJ2KsMtktPQn0sHry7Qc/S0HwZHTVBPkYUq5WQqmKg3T9/PPSexvr8LwfX+vOq0us9MjE714Ug69yIpn1kU9MaAXUfqnnaRzBL2v896RvN0DSaL84ii6vY5+OYPqpbIe/D9Q9crSwtJ5fJ66KK9sq/pq+L7vf4xPbJPn+Qt936d2OQdnWXZwUyK2F58PANaZMbI1oKdpfFwSjOZM8zR5Z5KET0z96M/zMHxC4oVPaKur21OIgOouO1lxU6+oTuFFgnTR7Rf1e7t5dXiV5E/sl50n1cV4sXYRl8PA0637x1dVd5AbqZLimF7VGwnohIKjzWH3q/7z06j4U/fzul7cN48m14Vu6S6eWGblo9xp/bp/dJEUY/vmokZT3aJ/dvOnDGTYWu+bBTm1TRjRyarB+V+oFp5QFYNHiYiKg3hw8S2TkoLWWA69X3TeV4X54d2kemInL1vPX9qsg8Rhcn0YhoOi99iPJ97URCaYWOTuK/8TfJrVq6oHLHZ6Z/Lp0wqNNx7Qg3Sw/2mU/nldd5/VTFZR0NyoJNl51GrbXSb107ulQfKpLEhOysP0jCJKLyvDbKxBVq+ujyySZOycufIov08nr95o/67S4swiLu49OtfgfA5uPEidln/tC39Q9J5FyYsmBfQsy55Zp+25YZIHyQ212N4Ykm5Wq6we+02FQXJdW/uNNv26f1yVVY+0f0d++Hf8hjuJ4+vb/p8t3/c/yqe1oRx6VVWv9jzv8UmS0DWC/m/HSgQAYJ0ZI8eKOkmvU701y/yRu/U4DG5w/55Gv+o+p5dXI8XPi3W9X5lkK+bm6mx7jqKh0qh4b5qmvSIpXlyl1VhAXygXDqmz+sX0PjYJBc+RYkq6QGZR/kF3mqtbdC8u4uIAd1oRZS/a0t+y7IWfRF4yKBZNguQP66w72AcuCbKxgF4lpT3/Jk3yQR1+FmWP7pSdp9L7hbpHxcojAb1Kqv27eb1ikXsRZ7cH9DheCryQti9jE03MoRdRdvmkgB574cQc+tZO/8mdohhrSzCt0Hhj5yYLUrufJvS23yT5fnxI6A1KfyiXe27Ii9z9dN8qLc6m472Tk6vnyiw7aqWA3s07F2dBek2v6l5W59Wlnax7fZlUb+XzZVExuMFoqMSL6f+kGxn/6LaSE1IXxTOLtGjNoYdC3KGTlf8UmeTiTt69OE+ri0Mv/mqn0xlptFnExZuzcOJTACOytPiHbt29rCqKy3rd7mVFmn8qCZORJzTquj4niqLfd6dZlMOXUg6qAFaCIneAXSQOg7YceiCFuJlPTOJwLBc1BZn5EeUGhiiHvqW7cqMuX4423up0tuzTKfvXLXWXjppQN6nqvH4vtcAu4qI1t9gr+h9texSLgnGv7FLAGrkJWOourZhDJ72yd2TmZ4/q5N2LeD28lYfjOfQ6LYdtGMq8fENZlveoiupSm3uiOvTxIvfpGsX50oxWORT1M5IoO6rObi/54Kj4eFKRe7/qntWv+3/Mp5M0iK7eurBwdz59WkqIsd9WFmXD/Uyi9HVJktwjT3NqTT44N3GYnMfr0Ou03rfOypE69DYL3S4F9OWK3NMkSMZyxYmXfoDu39xpgQzcgE452b17Ze+KJEiOaKtKIlkcTwzoW7qLrwlNOBKotQ4eniXVyKOJ/bL/mCKuznCntUmS4mFpnJ7gTqOnO5IwGmkc5/v+IXVdt/6u0jR9zh3veMej+PQ2SZIcobV+KJ8OADtY4I01RsoCP7g6DuKHs+nCM+N1wCuhoth+1RnJ1VBA6pb16e60NnXZGws8/e7SKxb6i59oy6GTfnfx7D0W73hlMuG54TjO/2Shu0ABU7nTq6Lzql6n95fuNNKt+y/O87w1iLkGdfhZ55q66A2LX7kkzMdKOIo4GwZ0et69LOr39zq9YTFvr+yNBXTKoS91F1Y8f2l8e0C0unXvxiItPs2nW2VRXzHhhoceFVvK4pxuiEYCfpEkD13sjR+3MeYBZVn+AZ/epq6qsXMTR8McuqCW+mlavDfPb2/xncRU5D7WKG6/PMlbg5KrzMpl20YsdJeOypPqiXx6UXSfWxfD4v+BKNhe1+8K/fBlWxa23ByasO3GUywsLDyLqhL4dIrdofLppoGTUZjRjbHbAl0lfnZzHuUHOtPGdMrONb1eb5FPD4KASmN+x5kkkyT5gOd5I+0/qBGi53l/67ZjWE4URcihA+wKaRR/0dfm/DIv3+Jr87Ykit4We17r4ymBF7yDiu3SKLo0i+LL0yCi9+6jOl6ZZdf06vr8Ikle0+903h4HwdW8Y5TU9/fNougrdVpekQbxFb2ic1XiRxe485AsLtoer1JZmn9+qbc06UK5f5aUt/DprqIoDgv96P1LC0vn1lX37Lqo39spx4M5ifzk6KWFpU/nWXldnpXX9jv9a3udhZP4fKTMOtenUTny7LkrDjN+8zRs+GWlcfa3eZ7f1f5dJuX5LY9m7VfExVfKtLiS0mJn8e2dvDPWNqAub29IaFFQror6Nj7dSqP0Yh6wXXW9uF+vrt+10OlekobxmxY6neu6RUXtB0aeVye9Xu/MaTsliYLxR+nSKB3J+UZRelMQFHexfw+K3Nm5oZvFwItWzKGXWXlUHMSfKLLymjIrr87S4uooiE62nxd5+d62Y6KvMTDxSM7dN9GwIZxD+V7wmTAczWlbRVE8M2oJ6JGO/rSIi5fy6SSJipOSZLStBP1v9aqFywIZ3NCv+6/t5NWZZVIMG7xRUTk9uuguY9HNVrfbHam6ofV1Op2LgyC4Koqi10dRdGld11dGUTRV4zsSBMELwjD8cFEUlwVBcEkYhvTbXHV1DADsQnRRaC4AbRfEuUEXuzgez7nAyqi3sXr7dzzxGWi6mPNpsGP0it4BW7qLN+TUVGR9eM3/cGsPigAAsInkeT5WZA07Bt2cZmF2zmLVHbZkBwAAgA3GU+HTq7x6pzHtrdQBAABgA6D+0kXLADEAAAAAAAAAAAAAsEOkafmYKErOT7Z3qOIXRfFcPg8AAADMuTwvB4N9pGn6vH6//9YgCNxORQAAAIZ+11PexCE04zh7ar/sj41C1ijCMDlmYWHp0k69cH5d9w7jM1hFUb0ky4qT+v3FE+q6d2Se5xM7LymK7u8lSbaNUlFU2zqd3slFUT/TnYe6au10eidlWXFyr9c7tq77NLLV2PPVNF9d90bGvLbSdHQgGFLX9dgxhGF8fJYV23q9hW1V1aF9OplSXddb+bwkTTt3S5yR3CZZWlp6UF3Xp5dleVFVVad4njc2iEjDW+ovje0roz0vfHKv07sgT4uLaQjRWZ9HrorOsZ2qd3K/2z+xW3eP6nQW78vnsdK0OIy+m263f2Ka5ifSqxDiID5fmyQMX7LQ623L0/SvkzB8CvXYx+eh7y3wvG0Lvd5JWZK8pCg6dPxj36+V5/mevd7CKXGcXpam+eujaPLvq1EkSX5EluXnx3F2dhAEz6Tn9N0ZkiQ5Js/zE8MwPCH0/RNDPzwhCII7u/MMxgJIkqfEYXxWnqZnCKGeQv82bB7qBvYhnhe8oa6750VR9CLqyY3Ps12wZxQlpxRFdanW3unLHUfTocxLy7K8oCzL18Vx/Cd8HgDYROjCHwUh9dI2cjFrlKEXfc3zgmfwD+q63i+K0vcnSfLHvV4vpRGfyrJ7dLZ9JLKxcaDTtLiJhs2k0cOyLLt/XXdPq6r6nRRG+LxRlBy9sLDlWd1ud2/qY5tet2zZwroLrffrdHoXFEVxF+ovvNfrPS2K4o/wLlBpP4Mg+oHnJWM3JXE83v2nMeP95FOApu5JKdH68jw/sCyrv19aWhq7cBO6aKfb+y+fRG/ZsuXSNE1fFscxdZJjaPS3fr//aD4jKcvOUwMTfoV1ITq0IBaSwITv7NbdZzVD4+b9Tv/RSZjeFMfdJT7/JGmSv49GiSvL8k5VVt2/S99RUb+zLeAmSXZ9lmX0/exFQ+XS+zyfrsV2Xdbvpe5Lfd/fp9PpPDpLsw93i+7IzYzv+/ttWVh8C32/ZZLcI46zp8Vx9kH+/ZI8zw+PoviashzcRMXUejzLijfHcfoKPi8py/LBWVZeE4aDLl49Or6iqP8sSfojo5Z5nvfe7esaJPod0nCiIzdJWZpeoYWmmw3qYrXI4uwQPjxxkVUvzfPyxOY8hlXVv7/nxSMDCpE8rw7vdPrXeJ53T/pt9Xpb9/Q8/5w0zceOg85DkiQ3NL36GbpBaEZIA4DNKqE+nKPo5ChIX8A/q7Lq2DotT6+L3kjumHg6+iSNosandzoLRywt3eHlfHoQhGP9fqdp+qClpS1jAbQs66OCYNlBOAaBuq5Hx/Ludhee0OstjHRXSfNlWXFqXfU/zHN4edYZ79Y1Ge+fnOv1Fs4vimLSQBZplhXX9PsL17YFQlJVlLvvjXUhOklRlO/pVL1jM2coTReVjnTL7sgQsiTLOvukSTEYDW4aSZyNDWxC/e9XZWfsO/K8YGzQmmkFZnQEwF7cW2y6bR0a3DyVo98vBaytW+848v1SIEvTsf7SB8qyvqYo+NCpRZlsPycTc/tWno8PzOOiXtki41/Mp3ORH1Gf6sva3ve6T7/RMUVRXuN58chxlGX99LIsx4aYBYBNjAJ6GoYPDIPRvq5JJ6/eURf1n2dBPJJDp2LAIquHfU8zOgqyj/OJedYeKNM0ez/PdZVlfXRdj48V7qJAXZajo0wVRfGQfn9xZBr1E7+wsLStLBcO7XWWXuV+FgTJWH/ZnomXvYinaXlQkmTn8ulWWdZHdjqdP82y8tHdbr9tSFZZVdVUY1STNE3vVlWdsyj3m8W3j/LmUEk8eeCWIq/fnYn2keS4LBkfiIZEYXIT/46SZHxY2WmFwWCo0hFxlI4EM+rfnQf0TqfzkKIoX+NOo9xrUdStN0dFURyQJPnIeANlXr8wSaqpcrKUA+bTmCINVw7WoRd9RIhOxqe78rx8Ra+32DrWehwXB9R1Z+Q4sqw8tCiqU91pALDJBSY4MsuyB6RxfmIWZcMeq7ppeVCZlEcWUfq4LMhGAnpVVM+lnLg7zRX6yWd4jskz4xdx0u32X5Omo6N7FUXxIqqvzrLyEEplWR6aZdk+7jyUg+uOjl7mZ1l+XVn27uVMo9zw/lXVGQzgURXdy4qiNyzqLPPuWEAPvGUv4nGe1R8Sor2onZRFl0bdGlQ5VFXvQ/xzyonFcXo5nz5JXXffnKbpvvQ+jYurUzFanEt1utnt47OPydP6DUUysTRhRJ6VrcdeZNWrwzAd+Y6MCW7MsuxRcRw/ir4jeqWY684zSRJnI9uhYmqqu3en0WA23brvDkLiJ0l2Lf9+i6K8morD3WkOP4rikZvLPO9cEkX1VIOWFEX5Cd/36fgeVWbZIZk/OMaR37UR5i+qpHhXys6PKwyz+xd59TEqUrfDyHJlWb99uePwvfhjbJqsqu6lZVm/ZZnlAGAzybLsKAroVAeeJvlwyNQ8GrxPIu3/Wa/ojQT0MquP6vcXqfFPq2bIyJELV5KMXsStuu6eUNf1yFCnZVkeXZb16/r9/uFhGFK94pNozHF3HgroSZJ/Nc/Lt3Y6vbf3egufaxsliwL6HnvcYZAzp0ZEWVp+0Ba35llnLKAncT5WUmEtLWw9L0mKiUNMLi5uvW+vszgc6zr007PyvDPSqInqyouiWrGYtuFnWTkclrNbLhxS5Z2/GpnBT/ftVv2J6+vW/VfGfnwwn97GSNP6HXXr7iv5cLRJklPd+hPzvHpCGCZPzPOcGlb23XkmCYPo1iwpTk7j/I11UV/e7w5KVVi7C3/ffm/hK0mUXNTv9K/udnufo8A4Og/9fvMb6bfLp1tBEI+UhiRx/o4kWZhqP5Mk/0xVdQ+n4+tW1eF5klA/92NF+1T1lIfpcVmUfsBT3qTcf0ANO8uycxM1qORF/lQltdxxeDq6mU8ji4uL+yZJ9mY6D0J4Y/XyALCJlHl+pBDiAfTeNwENfUnDplZpnJ5F07TQhwWsUVxR1IeVeflKd5or2J5DHxGG7TlfCm489720tMfRPIBwFKiXlvYY5uDSNPvQli1bxnKIFPhtDp0sdLccUhW9QVFlmY/XDadJ9U4+jZRleVAYJm/h011VVV+WZfm1vd7C5XXdu7zXW7ih318YCbZUr57ndevFmQvD8KlxnH2UcmJFXl9apPVlWVp+zp2nFnWeRvlYSYCVRPmFZVyO5GonyZP2OuMkyi7sdDoj31GWtRfPTyMMovfQkLB8iF4Xq0OXeVZ/mFq+s9lEEhdvruuFCX2hp90kzt/lTkmS4lxq8OdOm6Sq6pFlp6C61cKlQuhH8A9caVo/uyp7b3SnFVl9TpbVE4/DY8O/jivKPC/odzVxGF0A2M0FQfDCLMwGAT3QwR9R/bUQ6lghxOBunx5PiuNspPEN1efmWdFaD5wH+V19E43V9U6ocw2SJP8En0it3Ou6v2wdepJU+0dRMqxjpXr9JEmHJQxW0xp+28i0pHobFb2ncTHWyj3wkrYLZxRFKeXsJxa1U0v/PB+/GfD9iJYbaRld5J3WBoWc5wXvaVpPD9Vl9/QwTEfGlY/85OZCtI6HruMgo6LasacO2kghx0os6JTEUUolLiOM8drmnUrghWM3UhwF9DK7vb6cvt9OZ3Fs/Hgq7o+ibKRe3arrhWdHfna0O63MOo9O42JYirIcwxrvTSMy+YG87r+FjKN85JzGcXZIXfdblyvS+tllRv+XywvD+Dhe2gUAm0iSJEdQkfvtU+S7i6K+zP7la/+w0AvHWtOWefn6OAiexSZ7gRe+w/OS/dn0sVbunU4nS5LsujzPx3IzWVYe3e/3l70wUaO4xcUlt46VHvt5WxyPtmqmgE7PjrvThKjzLMs/VNe9q0anD0oMxoJyr7dwXlF0lm11H0XJkd3uwtjQo91u/7lxnLHzpA/udhboBmdiS+vtz7KPN76jjmWiKB15JC6O84eHYfQ2yiGOTk9PSNPpe5ZT0vCbrsw3wVVa6Iez6XSzMbHefiVhGK+4rO/7+2ZOQCd53nlbwR5vox9sFObvS5Lq7u7EOI6XjArfR6fMnU6HWRW9m42JJj5jb4Vh683dsvK8PsFT4djvwBWGVMVVjjRyo+Po1As3ecIbOQ4qsPK86CYhtq7Up4D0vMENyFTtAwBgN2SMocZtwyLIqqr+SilvGIAiP2oN6HQB6db1iXXVvSEK4jfUZX2+Z4Ibee7RStP8n3w/PN/3Q3pG+6IkSS+J49FHcSzqeCaOk5urqr48iuLLjPEvTdP8OHceuuAHQfRqdxrFz+11ibej+dI0P8GdRugRsCzLKfc8Io6zkdIFeg4+SbKfZllxdRxnV1MjrCCIr6YOTJrnmAeSJKXctOcu24jpmW0+MYrSx2ZZ9eEkKc8vsvq0LCvOcTsGSdP8DZ7ntRaVG+NRDjd1p1EXsUVR3VgU1ZlS6jdKaa5J0+I57jwr6VSdfyyz8i1JmFyQJ/nbpJBvi+P49/h8xJjget+PLs3z6mLfjy7x/fBCsf157BVpbVZsFEgNAaMo4a24u2GYjt1wDZp8hFQ6Yy4NguQ1SZS/NfDppqe98xaqpogC+v3l10ZRdlqalm/M02os1x7H2ZfyvLgsSdJLi6K+XAh5oRD+frfP4R0QRckleV6ckWX5a4MgvL4qeqe466CZ0rS6zPfiNxdF97QoSK8ois5VdEPL5iN5nncuiqLs8ijKXyelf1Fd9S6jx+P4jJ6XPElK//w0KU8Pg/RNxng3RlHa2koeAGBaiupDJz1zDcvrdhc/0PQG1nYzMDOqZ06SZKpGX7shL4o6FMRHqimW4dX11j3yNQ5hur1uP6YOfMYazN2uzpvW9RNLZRxeJCiIr5grF3HcW+Qd2QAAwC6QJMVDkmS04RYAAABsLHfL8/K4IAhWLIIGAACAOUUt44UQ9DjYMkW1AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADz5v8HxYzi3EDHbRwAAAAASUVORK5CYII=" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-ea55e1c3-ee6b-480b-8b87-564b3244ea02" display="block" class="djs-element djs-connection" data-element-id="ea55e1c3-ee6b-480b-8b87-564b3244ea02">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlowea55e1c3-ee6b-480b-8b87-564b3244ea02#1">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M220 115 L220 201" marker-end="url(#arrowSecuenceFlowea55e1c3-ee6b-480b-8b87-564b3244ea02)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-58ff9450-76ba-4a06-ba57-f467df06731b" display="block" class="djs-element djs-connection" data-element-id="58ff9450-76ba-4a06-ba57-f467df06731b">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow58ff9450-76ba-4a06-ba57-f467df06731b">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M261 231 L351 231" marker-end="url(#arrowSecuenceFlow58ff9450-76ba-4a06-ba57-f467df06731b)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-1a326555-7cc9-4eb2-9c7d-d2d12543608c" display="block" class="djs-element djs-connection" data-element-id="1a326555-7cc9-4eb2-9c7d-d2d12543608c">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow1a326555-7cc9-4eb2-9c7d-d2d12543608c">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M392 231 L427 231 C427 231 433 231 433 237 L433 361 C433 361 433 367 439 367 L478 367" marker-end="url(#arrowSecuenceFlow1a326555-7cc9-4eb2-9c7d-d2d12543608c)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 412, 256)" id="gfx-7ba0fb58-b8ae-49cb-a0ad-47239384388b" display="block" class="djs-element djs-shape" data-element-id="7ba0fb58-b8ae-49cb-a0ad-47239384388b">
+      <g class="djs-visual">
+        <rect x="0" y="0" width="90" height="30" fill-opacity="0" stroke-opacity="0" style="fill:#FFFFFF;stroke:transparent;" />
+        <svg width="90" height="25" class="djs-svg-text">
+          <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+            <tspan x="36.31941" y="14.75">Sim</tspan>
+          </text>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-9e70a6b7-9915-480a-ab1e-c5af1f0d2a97" display="block" class="djs-element djs-connection" data-element-id="9e70a6b7-9915-480a-ab1e-c5af1f0d2a97">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow9e70a6b7-9915-480a-ab1e-c5af1f0d2a97">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M371 211 L371 131" marker-end="url(#arrowSecuenceFlow9e70a6b7-9915-480a-ab1e-c5af1f0d2a97)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g transform="matrix(1, 0, 0, 1, 340, 184)" id="gfx-cca06592-3543-45c7-9073-a0460c77e272" display="block" class="djs-element djs-shape" data-element-id="cca06592-3543-45c7-9073-a0460c77e272">
+      <g class="djs-visual">
+        <rect x="0" y="0" width="90" height="30" fill-opacity="0" stroke-opacity="0" style="fill:#FFFFFF;stroke:transparent;" />
+        <svg width="90" height="25" class="djs-svg-text">
+          <text font-family="'Segoe UI'" font-size="10.6252px" font-style="normal" font-weight="normal" lineHeight="1.2" textDirection="0" textAlign="center" class="djs-label" style="fill:black;">
+            <tspan x="35.21488" y="14.75">Não</tspan>
+          </text>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-1f505c02-adf1-4091-bd33-81621bff5d25" display="block" class="djs-element djs-connection" data-element-id="1f505c02-adf1-4091-bd33-81621bff5d25">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow1f505c02-adf1-4091-bd33-81621bff5d25">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M416 101 L466 101" marker-end="url(#arrowSecuenceFlow1f505c02-adf1-4091-bd33-81621bff5d25)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-32437840-5fab-4eca-9322-7e15c65271ea" display="block" class="djs-element djs-connection" data-element-id="32437840-5fab-4eca-9322-7e15c65271ea">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow32437840-5fab-4eca-9322-7e15c65271ea">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M568 368 L618 368" marker-end="url(#arrowSecuenceFlow32437840-5fab-4eca-9322-7e15c65271ea)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-3f3ab2b7-1512-4557-9c30-10a20b93b85a" display="block" class="djs-element djs-connection" data-element-id="3f3ab2b7-1512-4557-9c30-10a20b93b85a">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow3f3ab2b7-1512-4557-9c30-10a20b93b85a">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M663 398 L663 465" marker-end="url(#arrowSecuenceFlow3f3ab2b7-1512-4557-9c30-10a20b93b85a)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-ab2bd5ba-84d5-4beb-8c26-6018e3c77bfe" display="block" class="djs-element djs-connection" data-element-id="ab2bd5ba-84d5-4beb-8c26-6018e3c77bfe">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlowab2bd5ba-84d5-4beb-8c26-6018e3c77bfe">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M663 525 L663 590" marker-end="url(#arrowSecuenceFlowab2bd5ba-84d5-4beb-8c26-6018e3c77bfe)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-3c3d3ef1-d3b4-4ee3-9c4e-863837c0d2e1" display="block" class="djs-element djs-connection" data-element-id="3c3d3ef1-d3b4-4ee3-9c4e-863837c0d2e1">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow3c3d3ef1-d3b4-4ee3-9c4e-863837c0d2e1">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M708 620 L746 620 C746 620 752 620 752 614 L752 227 C752 227 752 221 758 221 L796 221" marker-end="url(#arrowSecuenceFlow3c3d3ef1-d3b4-4ee3-9c4e-863837c0d2e1)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-53f0909d-3284-45bb-968a-c8cb7a568c43" display="block" class="djs-element djs-connection" data-element-id="53f0909d-3284-45bb-968a-c8cb7a568c43">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow53f0909d-3284-45bb-968a-c8cb7a568c43">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M886 221 L934 221" marker-end="url(#arrowSecuenceFlow53f0909d-3284-45bb-968a-c8cb7a568c43)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-689bd997-bfe7-40a0-a57a-a9e0caa8fb5c" display="block" class="djs-element djs-connection" data-element-id="689bd997-bfe7-40a0-a57a-a9e0caa8fb5c">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow689bd997-bfe7-40a0-a57a-a9e0caa8fb5c">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M979 251 L979 865" marker-end="url(#arrowSecuenceFlow689bd997-bfe7-40a0-a57a-a9e0caa8fb5c)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-8f746acf-b170-483e-9046-d4893a570f23" display="block" class="djs-element djs-connection" data-element-id="8f746acf-b170-483e-9046-d4893a570f23">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="9.8" refY="6" orient="auto" markerWidth="12" markerHeight="12" markerUnits="strokeWidth" id="arrowSecuenceFlow8f746acf-b170-483e-9046-d4893a570f23">
+              <path d="M0 0 L2 6 L0 12 L10 6 z" style="fill:black;" />
+            </marker>
+          </defs>
+          <path d="M1024 895 L1095 895" marker-end="url(#arrowSecuenceFlow8f746acf-b170-483e-9046-d4893a570f23)" stroke-width="1px" stroke-linejoin="round" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="djs-group">
+    <g id="gfx-480bf332-be9f-436c-9f53-ab77aa4809c9" display="block" class="djs-element djs-connection" data-element-id="480bf332-be9f-436c-9f53-ab77aa4809c9">
+      <g class="djs-visual">
+        <g>
+          <defs>
+            <marker refX="5.5" refY="4" orient="auto" markerWidth="10" markerHeight="8" id="arrowAssociation480bf332-be9f-436c-9f53-ab77aa4809c9">
+              <path d="M0 0 L4.5 4 L0 8" stroke-width="0.7px" stroke-dasharray="0" style="fill:none;stroke:black;" />
+            </marker>
+          </defs>
+          <path d="M618 495 L588 495" stroke-width="1.5px" stroke-linejoin="round" stroke-dasharray="2 5" shape-rendering="crispEdges" fill-opacity="0" class="" style="fill:transparent;stroke:black;" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(14, 14)" class="djs-group" xmlns="http://www.w3.org/2000/svg">
+    <image x="1020" y="956" width="190" height="60" xlink:href="data:image/png;base64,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" opacity="0.4" />
+  </g>
+</svg>
